@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+presidio-analyzer
+presidio-anonymizer
+spacy
+langchain
+langchain-community
+chromadb
+pydantic
+python-dotenv

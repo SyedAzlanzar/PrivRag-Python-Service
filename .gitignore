@@ -1,0 +1,29 @@
+# --- Python Specific ---
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+ENV/
+env/
+
+# --- Environment & Secrets ---
+.env
+.env.local
+.env.development
+.env.production
+*.pem
+
+# --- Vector Database (IMPORTANT) ---
+# Do NOT commit your local database folder to Git. 
+# It is heavy and contains tenant data.
+/chroma_db/
+/db/
+
+# --- Operating System ---
+.DS_Store
+Thumbs.db
+
+# --- Logs ---
+*.log
